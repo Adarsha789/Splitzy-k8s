@@ -2,10 +2,10 @@ argon2-cffi==25.1.0
 argon2-cffi-bindings==25.1.0
 asgiref==3.10.0
 cffi==2.0.0
-Django==5.2.7
+Django==5.2.20
 django-cors-headers==4.9.0
 django-storages[azure]==1.14.4
-djangorestframework==3.16.1
+djangorestframework==3.18.2
 djangorestframework_simplejwt==5.5.1
 drf-yasg==1.21.11
 gunicorn==23.0.0
@@ -13,10 +13,10 @@ inflection==0.5.1
 packaging==25.0
 psycopg2==2.9.11
 pycparser==2.23
-PyJWT==2.10.1
+PyJWT==2.15.0
 pytz==2025.2
 PyYAML==6.0.3
-sqlparse==0.5.3
+sqlparse==0.6.0
 tzdata==2025.2
 uritemplate==4.2.0
 whitenoise==6.7.0
